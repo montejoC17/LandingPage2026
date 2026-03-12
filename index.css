@@ -1,0 +1,315 @@
+* {
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+   
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    background-color: lightcyan;
+    position: fixed;
+    z-index: 4;
+}
+.headwrap {
+    
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.helogobox h1 {
+    margin-left: -20rem;
+}
+.hebox {
+    
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hebtnbox button {
+    padding: 5px 40px;
+    font-size: 22px;
+    border: none;
+    border-radius: 50px;
+}
+
+.helist {
+    list-style: none;
+    display: flex;
+}
+.helist li{
+    padding: 0 25px;
+    font-size: 19px;
+}
+
+
+.theone {
+    position: absolute;
+    bottom: 0;
+    visibility: hidden;
+}
+.thetwo {
+    position: absolute;
+    bottom: 0;
+    visibility: hidden;
+}
+.thethree {
+    position: absolute;
+    bottom: 0;
+    visibility: hidden;
+}
+
+main {
+    border: none ;
+    width: 100%;
+    height: 780px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: rgba(255, 0, 0, 0.466);
+}
+
+.mainrow{
+    margin-top: 110px;
+    border: 1px solid none ;
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.maintextbox {
+    border: 1px solid none ;
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.mainpbox{
+    margin-top: 30px;
+    border: 1px solid none;
+   width: 500px;
+   text-align: center;
+}
+.mainpicbox {
+    border: 1px solid none ;
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mainpicboxwrap {
+    border: 1px solid none ;
+    width: 90%;
+    height: 90%;
+    border-radius: 500px;
+    overflow: hidden;
+}
+.mainpicboxwrap img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.sec2 {
+    border: none ;
+    width: 100%;
+    height: 780px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    background-color:rgba(255, 30, 0, 0.712);
+    color: white;
+}
+.sec2wrap {
+    border: 1px solid none ;
+
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sec2wrap h1 {
+    margin-top:40px;
+    font-size: 40px;
+}
+.sec2wrap p {
+    margin-top:50px;
+    text-align: center;
+    font-size: 20px;
+    width: 600px;
+}
+.sec2wrap button {
+    margin-top:50px;
+    padding: 10px 50px;
+    font-size: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.sec3 {
+    border: none ;
+    width: 100%;
+    height: 780px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    background-color: lightcoral;
+} 
+
+.sec3wrap {
+    border: 1px solid none ;
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.sec3wraprow {
+    margin-top: 40px;
+    border: 1px solid none ;
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec3commentbox {
+    border: 1px solid black ;
+    width: 32%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+}
+
+.sec3comlogo {
+    margin-top: 30px;
+    border: 1px solid none ;
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.sec3comlogoo {
+    border: 1px solid none ;
+    width: 40%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.sec3comlogoo img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.sec3comtext {
+    border: 1px solid none ;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.sec3comtext p {
+    margin-top: 30px;
+    width: 270px;
+    text-align: center;
+   
+
+}
+
+footer {
+    border: none ;
+    width: 100%;
+    height: 780px;
+    display: flex;
+    position: relative;
+    background-color:   lightblue;
+} 
+
+.footerwrap {
+    border: none;
+    position: absolute;
+    bottom: 0;
+    background-color: lightblue;
+    border: 1px solid none ;
+    width: 100%;
+    height:55%;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+.footwrapper {
+    border: none ;
+    background-color: lightblue;
+    width: 94%;
+    height:90%;
+    display: flex; 
+    justify-content: space-between;
+    border-radius: 40px;
+}
+.footerdivision1 {
+    border: 1px solid none ;
+    background-color: rgba(0, 140, 255, 0.692);
+    width: 47%;
+    height:100%;
+    border-radius: 40px;
+}
+.footerdivision1 h1 {
+    margin: 30px 50px;
+    color: white;
+    letter-spacing: 3px;
+}
+.footerdivision1 p {
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 10px 50px;
+    color: red;
+    letter-spacing: 3px;
+}
+
+.footlist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    margin: 30px 60px;
+    font-size: 1.1rem;
+    color: white;
+}
+
+.footlist li:hover {
+    letter-spacing: 6px;
+}
+.footlist li {
+    letter-spacing: 1px;
+    transition: 0.4s ease-in-out;
+}
